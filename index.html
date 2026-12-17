@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAWINKEUN - Nikah Sah, Hukum Absah</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fdf8f3',
+                            100: '#faeee1',
+                            200: '#f3dac0',
+                            300: '#e9bf96',
+                            400: '#dc9c66',
+                            500: '#b8682f',
+                            600: '#8b3e0f',
+                            700: '#72310b',
+                            800: '#5a2609',
+                            900: '#3d1906',
+                            950: '#260e03',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#d97706',
+                            600: '#b45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-50 text-stone-800 font-sans antialiased">
+
+    <!-- Navbar -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md border-b border-brand-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 bg-brand-700 rounded-xl flex items-center justify-center text-white group-hover:bg-brand-800 transition shadow-sm">
+                        <i class="fa-solid fa-scale-balanced text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl font-extrabold text-brand-900 tracking-tight">KAWIN<span class="text-brand-600">KEUN</span></span>
+                        <span class="block text-[10px] font-semibold text-stone-500 uppercase tracking-widest -mt-1">Nikah Sah, Hukum Absah</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-7">
+                    <a href="#beranda" class="text-sm font-medium text-stone-700 hover:text-brand-700 transition">Home</a>
+                    <a href="#tentang" class="text-sm font-medium text-stone-700 hover:text-brand-700 transition">About Us</a>
+                    <a href="#paket" class="text-sm font-medium text-stone-700 hover:text-brand-700 transition">Layanan & Harga</a>
+                    <a href="#tim" class="text-sm font-medium text-stone-700 hover:text-brand-700 transition">Tim Kami</a>
+                    <a href="#kepatuhan" class="text-sm font-medium text-stone-700 hover:text-brand-700 transition">Kepatuhan</a>
+                    <a href="#konsultasi" class="px-5 py-2.5 bg-brand-700 text-white text-sm font-semibold rounded-xl hover:bg-brand-800 shadow-md hover:shadow-lg transition">
+                        Contact
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden p-2.5 rounded-xl text-stone-700 hover:bg-brand-100 transition" aria-label="Buka Menu">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Dropdown -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-brand-100 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#beranda" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-brand-50">Home</a>
+            <a href="#tentang" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-brand-50">About Us</a>
+            <a href="#paket" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-brand-50">Layanan & Harga</a>
+            <a href="#tim" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-brand-50">Tim Kami</a>
+            <a href="#kepatuhan" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-brand-50">Kepatuhan</a>
+            <a href="#konsultasi" class="block px-4 py-3 mt-2 text-center bg-brand-700 text-white font-semibold rounded-xl">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="pt-32 pb-20 lg:pt-40 lg:pb-28 bg-gradient-to-br from-brand-950 via-brand-900 to-brand-700 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-gold-500/15 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-brand-400/15 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-gold-400 text-xs font-semibold uppercase tracking-wider">
+                        <i class="fa-solid fa-ring"></i>
+                        <span>Layanan Hukum Perkawinan Terpercaya</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
+                        KAWINKEUN<br>
+                        <span class="text-gold-400">Nikah Sah, Hukum Absah</span>
+                    </h1>
+                    <p class="text-lg text-brand-100 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Kami membantu masyarakat menghadapi berbagai kebutuhan legal sebelum dan selama perkawinan—mulai dari konsultasi preventif, perjanjian pranikah, hingga pendampingan administrasi resmi.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#konsultasi" class="w-full sm:w-auto px-8 py-4 bg-gold-500 hover:bg-gold-600 text-brand-950 font-bold rounded-xl shadow-lg hover:shadow-xl transition flex items-center justify-center space-x-2">
+                            <span>Coba Konsultasi Gratis (15 Menit)</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#paket" class="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-xl border border-white/20 transition flex items-center justify-center">
+                            Lihat Paket Layanan
+                        </a>
+                    </div>
+                    <!-- Prinsip Highlight -->
+                    <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 pt-8 border-t border-white/15 text-xs font-medium text-brand-100">
+                        <div class="bg-white/5 px-3 py-2 rounded-lg text-center">Profesionalitas</div>
+                        <div class="bg-white/5 px-3 py-2 rounded-lg text-center">Transparansi</div>
+                        <div class="bg-white/5 px-3 py-2 rounded-lg text-center">Kerahasiaan</div>
+                        <div class="bg-white/5 px-3 py-2 rounded-lg text-center">Kemudahan Akses</div>
+                        <div class="bg-white/5 px-3 py-2 rounded-lg text-center col-span-2 sm:col-span-1">Kepastian Hukum</div>
+                    </div>
+                </div>
+
+                <!-- Hero Card Visual -->
+                <div class="lg:col-span-5 hidden lg:block">
+                    <div class="bg-white/10 backdrop-blur-lg border border-white/20 rounded-3xl p-8 shadow-2xl space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-14 h-14 bg-gold-500 rounded-2xl flex items-center justify-center text-brand-950 text-2xl">
+                                <i class="fa-solid fa-shield-heart"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-white">Value Proposition</h3>
+                                <p class="text-sm text-brand-100">Perlindungan Hukum Preventif & Kuratif</p>
+                            </div>
+                        </div>
+                        <div class="space-y-3 text-sm">
+                            <div class="bg-brand-950/50 p-3.5 rounded-2xl border border-white/10 flex items-center space-x-3">
+                                <i class="fa-solid fa-check-circle text-gold-400"></i>
+                                <span class="text-brand-50">Pengecekan syarat & berkas sebelum diajukan</span>
+                            </div>
+                            <div class="bg-brand-950/50 p-3.5 rounded-2xl border border-white/10 flex items-center space-x-3">
+                                <i class="fa-solid fa-check-circle text-gold-400"></i>
+                                <span class="text-brand-50">Draf perjanjian pranikah & pascanikah (MK 69/2015)</span>
+                            </div>
+                            <div class="bg-brand-950/50 p-3.5 rounded-2xl border border-white/10 flex items-center space-x-3">
+                                <i class="fa-solid fa-check-circle text-gold-400"></i>
+                                <span class="text-brand-50">Pengurusan satu pintu KUA / Disdukcapil</span>
+                            </div>
+                            <div class="bg-brand-950/50 p-3.5 rounded-2xl border border-white/10 flex items-center space-x-3">
+                                <i class="fa-solid fa-lock text-emerald-400"></i>
+                                <span class="text-brand-50">Data terenkripsi AES-256 sesuai UU PDP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami, Visi & Misi -->
+    <section id="tentang" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-5 space-y-5">
+                    <span class="text-brand-600 font-bold text-sm uppercase tracking-wider">Tentang Kami</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 leading-tight">Menjaga Kepastian Hukum Sejak Sebelum Menikah</h2>
+                    <p class="text-stone-600 leading-relaxed">
+                        <strong>Kawinkeun</strong> merupakan konsep usaha jasa hukum yang berfokus pada kebutuhan hukum masyarakat dalam bidang perkawinan. Kami tidak hanya berorientasi pada penyelesaian masalah saat terjadi sengketa, tetapi juga pada pencegahan permasalahan melalui konsultasi dan persiapan hukum sejak sebelum perkawinan.
+                    </p>
+                    <div class="p-6 rounded-2xl bg-brand-50 border border-brand-200">
+                        <h3 class="font-bold text-brand-900 text-lg mb-2 flex items-center space-x-2">
+                            <i class="fa-solid fa-eye text-brand-600"></i>
+                            <span>Visi Kawinkeun</span>
+                        </h3>
+                        <p class="text-sm text-stone-700 leading-relaxed">
+                            Menjadi layanan hukum perkawinan yang terpercaya dan profesional dalam memberikan kepastian serta perlindungan hukum bagi masyarakat sejak sebelum dan selama perkawinan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 bg-brand-50 rounded-3xl p-8 border border-brand-200">
+                    <h3 class="font-bold text-brand-900 text-xl mb-6 flex items-center space-x-2">
+                        <i class="fa-solid fa-bullseye text-brand-600"></i>
+                        <span>Misi Kawinkeun</span>
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                        <div class="bg-white p-4 rounded-xl border border-brand-100 shadow-sm">
+                            <span class="font-extrabold text-brand-600 mr-1">01.</span>
+                            Mengutamakan kebutuhan, kepentingan, dan kenyamanan setiap klien.
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-brand-100 shadow-sm">
+                            <span class="font-extrabold text-brand-600 mr-1">02.</span>
+                            Meningkatkan kesadaran hukum mengenai hak, kewajiban, dan konsekuensi perkawinan.
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-brand-100 shadow-sm">
+                            <span class="font-extrabold text-brand-600 mr-1">03.</span>
+                            Menyediakan pendampingan hukum menyeluruh sebelum, selama, dan setelah perkawinan.
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-brand-100 shadow-sm">
+                            <span class="font-extrabold text-brand-600 mr-1">04.</span>
+                            Pelayanan praktis, transparan, komunikatif, dan mudah dipahami berbagai kalangan.
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-brand-100 shadow-sm">
+                            <span class="font-extrabold text-brand-600 mr-1">05.</span>
+                            Solusi hukum preventif dan solutif untuk mengantisipasi sengketa keluarga.
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-brand-100 shadow-sm">
+                            <span class="font-extrabold text-brand-600 mr-1">06.</span>
+                            Menjunjung tinggi profesionalitas, etika, kerahasiaan, dan kepatuhan hukum.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Masalah yang Kami Bantu -->
+    <section class="py-16 bg-brand-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-gold-400 font-bold text-sm uppercase tracking-wider">Tantangan Masyarakat</span>
+                <h2 class="text-3xl font-extrabold mt-2">Permasalahan yang Sering Dihadapi</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                <div class="bg-white/10 border border-white/15 rounded-2xl p-5 text-center hover:bg-white/15 transition">
+                    <i class="fa-solid fa-hands-praying text-gold-400 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-sm">Perkawinan Beda Agama</h3>
+                </div>
+                <div class="bg-white/10 border border-white/15 rounded-2xl p-5 text-center hover:bg-white/15 transition">
+                    <i class="fa-solid fa-earth-asia text-gold-400 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-sm">Perbedaan Kewarganegaraan</h3>
+                </div>
+                <div class="bg-white/10 border border-white/15 rounded-2xl p-5 text-center hover:bg-white/15 transition">
+                    <i class="fa-solid fa-folder-open text-gold-400 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-sm">Administrasi Pernikahan Rumit</h3>
+                </div>
+                <div class="bg-white/10 border border-white/15 rounded-2xl p-5 text-center hover:bg-white/15 transition">
+                    <i class="fa-solid fa-book-open text-gold-400 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-sm">Minimnya Pengetahuan Hukum</h3>
+                </div>
+                <div class="bg-white/10 border border-white/15 rounded-2xl p-5 text-center hover:bg-white/15 transition sm:col-span-2 lg:col-span-1">
+                    <i class="fa-solid fa-wallet text-gold-400 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-sm">Akses Hukum Terjangkau</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alur Solusi (5 Langkah) -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-brand-600 font-bold text-sm uppercase tracking-wider">Cara Kerja</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 mt-2">5 Langkah Mudah Bersama Kawinkeun</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+                <div class="p-6 rounded-2xl bg-brand-50 border border-brand-200 relative">
+                    <div class="w-10 h-10 rounded-full bg-brand-700 text-white font-bold flex items-center justify-center mb-4">1</div>
+                    <h3 class="font-bold text-brand-900 mb-2">Registrasi & Login</h3>
+                    <p class="text-xs text-stone-600 leading-relaxed">Buat akun dan lengkapi data awal Anda dengan aman.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-brand-50 border border-brand-200 relative">
+                    <div class="w-10 h-10 rounded-full bg-brand-700 text-white font-bold flex items-center justify-center mb-4">2</div>
+                    <h3 class="font-bold text-brand-900 mb-2">Konsultasi Gratis</h3>
+                    <p class="text-xs text-stone-600 leading-relaxed">User baru mendapatkan 1x kesempatan konsultasi awal secara gratis.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-brand-50 border border-brand-200 relative">
+                    <div class="w-10 h-10 rounded-full bg-brand-700 text-white font-bold flex items-center justify-center mb-4">3</div>
+                    <h3 class="font-bold text-brand-900 mb-2">Pilih Paket Layanan</h3>
+                    <p class="text-xs text-stone-600 leading-relaxed">Pilih layanan hukum dalam paket transparan sesuai kebutuhan.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-brand-50 border border-brand-200 relative">
+                    <div class="w-10 h-10 rounded-full bg-brand-700 text-white font-bold flex items-center justify-center mb-4">4</div>
+                    <h3 class="font-bold text-brand-900 mb-2">Pembayaran</h3>
+                    <p class="text-xs text-stone-600 leading-relaxed">Lakukan pembayaran sesuai harga paket tanpa biaya tersembunyi.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-brand-50 border border-brand-200 relative">
+                    <div class="w-10 h-10 rounded-full bg-gold-500 text-brand-950 font-bold flex items-center justify-center mb-4">5</div>
+                    <h3 class="font-bold text-brand-900 mb-2">Dapatkan Pelayanan</h3>
+                    <p class="text-xs text-stone-600 leading-relaxed">Nikmati pendampingan hukum dan pantau status berkas secara real-time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan dan Harga -->
+    <section id="paket" class="py-20 bg-brand-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold text-sm uppercase tracking-wider">Transparan & Tanpa Biaya Tersembunyi</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 mt-2">Paket Layanan & Harga</h2>
+                <p class="text-stone-600 mt-4">Seluruh biaya ditampilkan secara jelas sesuai ketentuan UU Perlindungan Konsumen.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Kawinkeun First -->
+                <div class="bg-white rounded-3xl p-8 border border-brand-200 shadow-sm hover:shadow-lg transition flex flex-col">
+                    <span class="inline-block w-fit px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-bold mb-4">PEMULA</span>
+                    <h3 class="text-xl font-extrabold text-brand-900">KAWINKEUN FIRST</h3>
+                    <div class="text-3xl font-extrabold text-emerald-600 mt-3 mb-4">GRATIS</div>
+                    <p class="text-sm text-stone-600 mb-6 flex-grow">Konsultasi pertama kali gratis dengan durasi 15 menit untuk memetakan kebutuhan hukum pernikahan Anda.</p>
+                    <a href="#konsultasi" class="w-full py-3 rounded-xl bg-brand-100 hover:bg-brand-200 text-brand-900 font-bold text-center transition">Pilih Paket</a>
+                </div>
+
+                <!-- Kawinkeun Konsul -->
+                <div class="bg-white rounded-3xl p-8 border border-brand-200 shadow-sm hover:shadow-lg transition flex flex-col">
+                    <span class="inline-block w-fit px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold mb-4">PER SESI</span>
+                    <h3 class="text-xl font-extrabold text-brand-900">KAWINKEUN KONSUL</h3>
+                    <div class="text-3xl font-extrabold text-brand-700 mt-3 mb-4">Rp 150.000</div>
+                    <p class="text-sm text-stone-600 mb-6 flex-grow">Konsultasi per sesi terkait hukum perkawinan dengan durasi 1 jam bersama konsultan hukum.</p>
+                    <a href="#konsultasi" class="w-full py-3 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-bold text-center transition">Pilih Paket</a>
+                </div>
+
+                <!-- Kawinkeun Basic -->
+                <div class="bg-white rounded-3xl p-8 border border-brand-200 shadow-sm hover:shadow-lg transition flex flex-col">
+                    <span class="inline-block w-fit px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold mb-4">PENDAMPINGAN</span>
+                    <h3 class="text-xl font-extrabold text-brand-900">KAWINKEUN BASIC</h3>
+                    <div class="text-3xl font-extrabold text-brand-700 mt-3 mb-4">Rp 1.500.000</div>
+                    <p class="text-sm text-stone-600 mb-6 flex-grow">Konsultasi dan pendampingan administrasi nikah satu pintu melalui jalur resmi KUA atau Disdukcapil.</p>
+                    <a href="#konsultasi" class="w-full py-3 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-bold text-center transition">Pilih Paket</a>
+                </div>
+
+                <!-- Kawinkeun Sepakat -->
+                <div class="bg-brand-900 text-white rounded-3xl p-8 border-2 border-gold-400 shadow-xl flex flex-col relative lg:col-span-1">
+                    <span class="inline-block w-fit px-3 py-1 rounded-full bg-gold-500 text-brand-950 text-xs font-bold mb-4">TERPOPULER</span>
+                    <h3 class="text-xl font-extrabold">KAWINKEUN SEPAKAT</h3>
+                    <div class="text-3xl font-extrabold text-gold-400 mt-3 mb-4">Rp 5.500.000</div>
+                    <p class="text-sm text-brand-100 mb-6 flex-grow">Konsultasi dan pendampingan nikah serta pembuatan draf perjanjian pranikah / pascanikah sesuai hukum.</p>
+                    <a href="#konsultasi" class="w-full py-3 rounded-xl bg-gold-500 hover:bg-gold-600 text-brand-950 font-bold text-center transition">Pilih Paket</a>
+                </div>
+
+                <!-- Kawinkeun Global -->
+                <div class="bg-white rounded-3xl p-8 border border-brand-200 shadow-sm hover:shadow-lg transition flex flex-col md:col-span-2 lg:col-span-2">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <span class="inline-block w-fit px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold mb-3">INTERNASIONAL</span>
+                            <h3 class="text-2xl font-extrabold text-brand-900">KAWINKEUN GLOBAL</h3>
+                            <p class="text-sm text-stone-600 mt-2 max-w-xl">Konsultasi, legalisasi dokumen, perjanjian kawin campuran (WNI-WNA), dan pendampingan lengkap bagi pasangan beda kewarganegaraan.</p>
+                        </div>
+                        <div class="shrink-0 text-left sm:text-right">
+                            <div class="text-3xl font-extrabold text-brand-700 mb-3">Rp 10.000.000</div>
+                            <a href="#konsultasi" class="inline-block px-8 py-3 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-bold transition">Pilih Paket Global</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tim Kawinkeun -->
+    <section id="tim" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-brand-600 font-bold text-sm uppercase tracking-wider">Struktur Organisasi</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 mt-2">Tim KAWINKEUN</h2>
+            </div>
+
+            <!-- CEO -->
+            <div class="flex justify-center mb-10">
+                <div class="bg-brand-900 text-white rounded-2xl p-6 text-center w-full max-w-xs shadow-lg border-b-4 border-gold-400">
+                    <div class="w-16 h-16 rounded-full bg-gold-500 text-brand-950 font-extrabold text-xl flex items-center justify-center mx-auto mb-3">NA</div>
+                    <h3 class="font-bold text-lg">Naufal Azhar Naraya</h3>
+                    <p class="text-xs text-gold-400 font-semibold uppercase tracking-wider mt-1">CEO</p>
+                </div>
+            </div>
+
+            <!-- Direksi -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
+                <div class="bg-brand-50 rounded-2xl p-5 text-center border border-brand-200">
+                    <h4 class="font-bold text-brand-900">Grania Mutiara Rahmah</h4>
+                    <p class="text-xs text-brand-600 font-semibold uppercase mt-1">Dir. Keuangan</p>
+                </div>
+                <div class="bg-brand-50 rounded-2xl p-5 text-center border border-brand-200">
+                    <h4 class="font-bold text-brand-900">Arlina Lorent</h4>
+                    <p class="text-xs text-brand-600 font-semibold uppercase mt-1">Dir. Perencanaan & Pengembangan</p>
+                </div>
+                <div class="bg-brand-50 rounded-2xl p-5 text-center border border-brand-200">
+                    <h4 class="font-bold text-brand-900">Mochamad Malkan</h4>
+                    <p class="text-xs text-brand-600 font-semibold uppercase mt-1">Dir. Operasional</p>
+                </div>
+                <div class="bg-brand-50 rounded-2xl p-5 text-center border border-brand-200">
+                    <h4 class="font-bold text-brand-900">Kayla Bunga Rafifah</h4>
+                    <p class="text-xs text-brand-600 font-semibold uppercase mt-1">Dir. Kepatuhan & Manajemen Risiko</p>
+                </div>
+            </div>
+
+            <!-- Staff -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                <div class="bg-white rounded-xl p-4 text-center border border-stone-200">
+                    <h5 class="font-semibold text-sm text-stone-800">Gilba Jannubatul Fashla</h5>
+                    <p class="text-[11px] text-stone-500 mt-1">Staff Keuangan</p>
+                </div>
+                <div class="bg-white rounded-xl p-4 text-center border border-stone-200">
+                    <h5 class="font-semibold text-sm text-stone-800">Prasetyani</h5>
+                    <p class="text-[11px] text-stone-500 mt-1">Staff Keuangan</p>
+                </div>
+                <div class="bg-white rounded-xl p-4 text-center border border-stone-200">
+                    <h5 class="font-semibold text-sm text-stone-800">Andrian Danish Akbar</h5>
+                    <p class="text-[11px] text-stone-500 mt-1">Staff Perencanaan & Peng.</p>
+                </div>
+                <div class="bg-white rounded-xl p-4 text-center border border-stone-200">
+                    <h5 class="font-semibold text-sm text-stone-800">Muhamad Zidane</h5>
+                    <p class="text-[11px] text-stone-500 mt-1">Staff Operasional</p>
+                </div>
+                <div class="bg-white rounded-xl p-4 text-center border border-stone-200 col-span-2 sm:col-span-1">
+                    <h5 class="font-semibold text-sm text-stone-800">Raya Robiul Tsani N.</h5>
+                    <p class="text-[11px] text-stone-500 mt-1">Staff Kepatuhan & Risiko</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ketaatan Undang-Undang -->
+    <section id="kepatuhan" class="py-16 bg-brand-50 border-y border-brand-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-600 font-bold text-sm uppercase tracking-wider">Fondasi Operasional</span>
+                <h2 class="text-3xl font-extrabold text-brand-900 mt-2">Ketaatan Undang-Undang & Etika</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-sm">
+                <div class="bg-white p-6 rounded-2xl border border-brand-200 shadow-sm">
+                    <i class="fa-solid fa-landmark text-brand-600 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-brand-900 mb-2">UU Perkawinan</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Seluruh proses mengacu pada UU No. 1 Tahun 1974 tentang Perkawinan dan Putusan MK 69/PUU-XIII/2015.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-brand-200 shadow-sm">
+                    <i class="fa-solid fa-user-tie text-brand-600 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-brand-900 mb-2">UU Advokat & KEAI</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Bekerja sama dengan advokat berizin resmi sesuai UU No. 18 Tahun 2003 dengan prinsip upaya terbaik, bukan jaminan hasil.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-brand-200 shadow-sm">
+                    <i class="fa-solid fa-shield-halved text-brand-600 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-brand-900 mb-2">UU PDP</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Data pribadi dienkripsi (SSL/TLS & AES-256) dengan retensi penghapusan otomatis 30 hari pasca layanan sesuai UU No. 27 Tahun 2022.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-brand-200 shadow-sm">
+                    <i class="fa-solid fa-file-contract text-brand-600 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-brand-900 mb-2">PSE, Konsumen & HKI</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Terdaftar PSE Kominfo, transparan sesuai UU Perlindungan Konsumen, dan dilindungi UU Hak Cipta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulir Konsultasi -->
+    <section id="konsultasi" class="py-20 bg-brand-900 text-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-gold-400 font-bold text-sm uppercase tracking-wider">Contact Us</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">Mulai Konsultasi Bersama KAWINKEUN</h2>
+                    <p class="text-brand-100 leading-relaxed text-sm">
+                        Punya pertanyaan seputar syarat pernikahan, perjanjian pranikah, atau pernikahan campuran? Hubungi kami dengan privasi terjamin.
+                    </p>
+                    <div class="p-4 rounded-2xl bg-white/10 border border-white/15 text-xs text-brand-100 leading-relaxed">
+                        <strong class="text-gold-400 block mb-1">Disclaimer Etika:</strong>
+                        Kawinkeun adalah fasilitator teknologi dan pendamping administrasi, bukan lembaga peradilan. Keputusan pencatatan pernikahan tetap berada pada pejabat berwenang (KUA/Disdukcapil).
+                    </div>
+                </div>
+
+                <!-- Form Card -->
+                <div class="lg:col-span-7 bg-white text-stone-800 rounded-3xl p-8 shadow-2xl">
+                    <form id="consultationForm" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="nama" class="block text-sm font-semibold text-stone-700 mb-1.5">Nama Lengkap</label>
+                                <input type="text" id="nama" required placeholder="Masukkan nama Anda" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:ring-2 focus:ring-brand-700 focus:border-brand-700 outline-none transition">
+                            </div>
+                            <div>
+                                <label for="telepon" class="block text-sm font-semibold text-stone-700 mb-1.5">Nomor WhatsApp</label>
+                                <input type="tel" id="telepon" required placeholder="0812xxxx" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:ring-2 focus:ring-brand-700 focus:border-brand-700 outline-none transition">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="email" class="block text-sm font-semibold text-stone-700 mb-1.5">Alamat Email</label>
+                                <input type="email" id="email" required placeholder="nama@email.com" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:ring-2 focus:ring-brand-700 focus:border-brand-700 outline-none transition">
+                            </div>
+                            <div>
+                                <label for="kategori" class="block text-sm font-semibold text-stone-700 mb-1.5">Pilih Paket Layanan</label>
+                                <select id="kategori" required class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:ring-2 focus:ring-brand-700 focus:border-brand-700 outline-none transition">
+                                    <option value="">Pilih paket...</option>
+                                    <option value="KAWINKEUN FIRST (Gratis 15 Menit)">KAWINKEUN FIRST (Gratis 15 Menit)</option>
+                                    <option value="KAWINKEUN KONSUL (Rp 150.000)">KAWINKEUN KONSUL (Rp 150.000)</option>
+                                    <option value="KAWINKEUN BASIC (Rp 1.500.000)">KAWINKEUN BASIC (Rp 1.500.000)</option>
+                                    <option value="KAWINKEUN SEPAKAT (Rp 5.500.000)">KAWINKEUN SEPAKAT (Rp 5.500.000)</option>
+                                    <option value="KAWINKEUN GLOBAL (Rp 10.000.000)">KAWINKEUN GLOBAL (Rp 10.000.000)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="pesan" class="block text-sm font-semibold text-stone-700 mb-1.5">Ceritakan Kebutuhan Anda</label>
+                            <textarea id="pesan" rows="4" required placeholder="Contoh: Kami ingin berkonsultasi mengenai perjanjian pranikah atau administrasi nikah beda negara..." class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:ring-2 focus:ring-brand-700 focus:border-brand-700 outline-none transition resize-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 bg-brand-700 hover:bg-brand-800 text-white font-bold rounded-xl shadow-lg hover:shadow-xl transition flex items-center justify-center space-x-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Kirim Permintaan Konsultasi</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-950 text-brand-200 py-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="w-9 h-9 bg-gold-500 rounded-lg flex items-center justify-center text-brand-950">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <div>
+                    <span class="text-lg font-bold text-white">KAWIN<span class="text-gold-400">KEUN</span></span>
+                    <span class="block text-[10px] text-brand-300">Nikah Sah, Hukum Absah</span>
+                </div>
+            </div>
+            <p class="text-xs text-center md:text-left">&copy; 2026 KAWINKEUN. Hak Cipta Dilindungi Undang-Undang.</p>
+            <div class="flex space-x-3">
+                <a href="#" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Konfirmasi Pengiriman -->
+    <div id="successModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-brand-950/75 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-8 text-center shadow-2xl">
+            <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-3xl mx-auto mb-5">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 class="text-2xl font-extrabold text-brand-900 mb-2">Permintaan Terkirim!</h3>
+            <p id="modalMessage" class="text-stone-600 text-sm mb-6 leading-relaxed"></p>
+            <button id="closeModalBtn" class="w-full py-3.5 bg-brand-700 hover:bg-brand-800 text-white font-bold rounded-xl transition">
+                Mengerti
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript Interaktivitas -->
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        const consultationForm = document.getElementById('consultationForm');
+        const successModal = document.getElementById('successModal');
+        const modalMessage = document.getElementById('modalMessage');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+
+        consultationForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const nama = document.getElementById('nama').value.trim();
+            const kategori = document.getElementById('kategori').value;
+
+            modalMessage.textContent = `Terima kasih, ${nama}. Permintaan konsultasi Anda untuk paket "${kategori}" telah kami terima. Tim KAWINKEUN akan segera menghubungi Anda melalui WhatsApp atau email.`;
+            successModal.classList.remove('hidden');
+            consultationForm.reset();
+        });
+
+        closeModalBtn.addEventListener('click', () => {
+            successModal.classList.add('hidden');
+        });
+
+        successModal.addEventListener('click', (e) => {
+            if (e.target === successModal) {
+                successModal.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
